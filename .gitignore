@@ -1,0 +1,25 @@
+# Eclipse
+bin/
+*.launch
+.settings/
+.metadata/
+.classpath
+.project
+
+# IntelliJ IDEA
+out/
+*.ipr
+*.iws
+*.iml
+.idea/
+
+# Gradle
+build/
+.gradle/
+
+# Runtime output
+run/
+workspace/
+
+# Forge MDK
+forge*changelog.txt
